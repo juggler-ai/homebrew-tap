@@ -5,8 +5,7 @@ cask "juggler" do
   version "0.8.4"
   sha256 "8555fc9c0032831e6b4cf4f19e7d3fd334ded4453478fad177ae11df7cb57ce0"
 
-  url "https://github.com/juggler-ai/juggler/releases/download/v#{version}/Juggler-v#{version}.dmg",
-      verified: "github.com/juggler-ai/juggler/"
+  url "https://github.com/juggler-ai/juggler/releases/download/v#{version}/Juggler-v#{version}.dmg"
   name "Juggler"
   desc "See and control your coding agent, locally or remotely"
   homepage "https://juggler.studio/"
