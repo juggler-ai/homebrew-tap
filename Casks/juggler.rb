@@ -2,8 +2,8 @@
 # juggler-pro, and pushed here by its release workflow on every stable release.
 # Edit the template, not this file: the next release overwrites it.
 cask "juggler" do
-  version "0.8.6"
-  sha256 "acab06bc7a8545b133363b91915d2c976df53b9716773642490abd18ecea9828"
+  version "0.8.7"
+  sha256 "abac8de6ecb6a382ba36021177ecc5430992c2232ebe23efda46ed986b584b0c"
 
   url "https://github.com/juggler-ai/juggler/releases/download/v#{version}/Juggler-v#{version}.dmg",
       verified: "github.com/juggler-ai/juggler/"
